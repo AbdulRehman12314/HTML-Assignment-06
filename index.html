@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+  <style>
+    body {
+      background-color: #fdd;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 600px;
+      margin: 50px auto;
+      background-color: #fdd;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      color: black;
+      font-size: 32px;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      font-size: 16px;
+    }
+
+    td {
+      padding: 10px 5px;
+      vertical-align: top;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 6px;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+
+    input[type="file"] {
+      font-size: 15px;
+    }
+
+    input[type="submit"] {
+      display: block;
+      margin: 20px auto 0;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .dob-inputs input {
+      width: 30%;
+      display: inline-block;
+    }
+
+    .name-inputs input {
+      width: 47%;
+      display: inline-block;
+    }
+
+    .phone-input input[type="text"] {
+      width: 80%;
+    }
+
+    .phone-input input[type="tel"] {
+      width: 15%;
+      margin-right: 5px;
+    }
+
+    textarea {
+      height: 80px;
+      resize: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Student Registration Form</h1>
+
+    <form>
+      <table>
+        <tr>
+          <td>Roll no. :</td>
+          <td><input type="text" name="rollno" required></td>
+        </tr>
+        <tr>
+          <td>Student name :</td>
+          <td class="name-inputs">
+            <input type="text" placeholder="First Name" name="fname"> -
+            <input type="text" placeholder="Last Name" name="lname">
+          </td>
+        </tr>
+        <tr>
+          <td>Father's name :</td>
+          <td><input type="text" name="fathername"></td>
+        </tr>
+        <tr>
+          <td>Date of birth :</td>
+          <td class="dob-inputs">
+            <input type="text" placeholder="Day" name="day">
+            <input type="text" placeholder="Month" name="month">
+            <input type="text" placeholder="Year" name="year">
+            <span style="font-size: 13px;">(DD-MM-YYYY)</span>
+          </td>
+        </tr>
+        <tr>
+          <td>Mobile no. :</td>
+          <td class="phone-input">
+            <input type="tel" value="+92" readonly>
+            <input type="text" name="mobile">
+          </td>
+        </tr>
+        <tr>
+          <td>Email id :</td>
+          <td><input type="email" name="email"></td>
+        </tr>
+        <tr>
+          <td>Password :</td>
+          <td><input type="password" name="password"></td>
+        </tr>
+        <tr>
+          <td>Gender :</td>
+          <td>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+          </td>
+        </tr>
+        <tr>
+          <td>Department :</td>
+          <td>
+            <input type="checkbox" name="dept" value="CSE"> CSE
+            <input type="checkbox" name="dept" value="IT"> IT
+            <input type="checkbox" name="dept" value="ECE"> ECE
+            <input type="checkbox" name="dept" value="Civil"> Civil
+            <input type="checkbox" name="dept" value="Mech"> Mech
+          </td>
+        </tr>
+        <tr>
+          <td>Course :</td>
+          <td>
+            <select name="course">
+              <option selected disabled>---------------- Select Current Course's ----------------</option>
+              <option value="B.Tech">B.Tech</option>
+              <option value="M.Tech">M.Tech</option>
+              <option value="MBA">MBA</option>
+              <option value="Diploma">Diploma</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Student photo :</td>
+          <td><input type="file" name="photo"></td>
+        </tr>
+        <tr>
+          <td>City :</td>
+          <td><input type="text" name="city"></td>
+        </tr>
+        <tr>
+          <td>Address :</td>
+          <td><textarea name="address"></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" style="text-align:center;">
+            <input type="submit" value="Register">
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+
+</body>
+</html>
